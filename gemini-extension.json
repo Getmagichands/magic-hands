@@ -1,0 +1,11 @@
+{
+  "name": "magic-hands",
+  "version": "0.6.1",
+  "description": "Let Gemini see your screen, click, type and run commands on your own Windows, Mac or Linux computer.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "magic-hands": {
+      "httpUrl": "https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp"
+    }
+  }
+}
