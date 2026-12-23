@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "magic-hands": {
-      "url": "https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp"
+      "url": "https://magic-hands-public-mcp.vercel.app/mcp"
     }
   }
 }

@@ -11,7 +11,7 @@ Website: https://getmagichands.github.io/?utm_source=github
 Connector URL (remote MCP, Streamable HTTP, OAuth sign-in):
 
 ```
-https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp
+https://magic-hands-public-mcp.vercel.app/mcp
 ```
 
 | App | How |
@@ -19,6 +19,7 @@ https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp
 | Claude (web, desktop, mobile) | Settings > Connectors > Add custom connector, paste the URL |
 | ChatGPT | Settings > Apps, add the URL as a custom connector |
 | Cursor / VS Code | Add to your MCP config (below) |
+| Cline | Ask Cline to follow [llms-install.md](llms-install.md) |
 | Gemini CLI | `gemini extensions install https://github.com/Getmagichands/magic-hands` |
 | Grok Build | Install "Magic Hands" from the Grok Build Directory |
 
@@ -26,7 +27,7 @@ https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp
 {
   "mcpServers": {
     "magic-hands": {
-      "url": "https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp"
+      "url": "https://magic-hands-public-mcp.vercel.app/mcp"
     }
   }
 }
@@ -34,7 +35,7 @@ https://apkfpnjonodbssujjtdn.supabase.co/functions/v1/magic-hands-mcp
 
 Then say **"connect my PC"**. You get a one-click setup link:
 
-- **Windows:** the installer downloads by itself. Open it and you're done.
+- **Windows:** the Microsoft Store opens. Click Get, then Open, and accept the pop-up.
 - **Mac / Linux:** copy one line into Terminal. On a Mac, a small Magic Hands window walks you through two switches.
 
 Watch setup: https://getmagichands.github.io/go?utm_source=github
@@ -57,7 +58,7 @@ Privacy: https://getmagichands.github.io/privacy · Terms: https://getmagichands
 
 ## Pricing
 
-Free to start with 2,000 actions. Pro is $14.99/month (founder price) for unlimited use.
+Free to start: 1,000 screen actions, then 300 more every month, plus 2,500 coding actions a month. No card needed. Pro is $14.99/month (founder price) for unlimited use.
 
 ## Tools
 
